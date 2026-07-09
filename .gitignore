@@ -42,3 +42,11 @@ example
 # generated native folders
 /ios
 /android
+
+# EAS Build
+.eas/
+
+# Supabase
+supabase/.temp/
+supabase/.branch/
+supabase/**/.env
